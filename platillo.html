@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Flautas Mexicanas</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    /* 🔥 NUEVO FONDO (SUELO DE COCINA) */
+    background-image: url("https://img.freepik.com/foto-gratis/fondo-textura-piso-cocina_23-2148853783.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* CAPA OSCURA PARA QUE EL TEXTO SE LEA MEJOR */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+    z-index: -1;
+}
+
+/* MARQUESINA */
+.marquesina {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    position: fixed;
+    top: 0;
+}
+
+.texto {
+    display: inline-block;
+    padding-left: 100%;
+    animation: mover 10s linear infinite;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+@keyframes mover {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+/* CONTENEDOR */
+.info {
+    width: 80%;
+    margin: 120px auto 40px;
+}
+
+/* FLEX */
+.contenido {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* TEXTO */
+.texto-info {
+    flex: 1;
+    background: rgba(0,0,0,0.6);
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    text-align: justify;
+    line-height: 1.7;
+}
+
+/* IMAGEN */
+.imagen {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.imagen img {
+    width: 350px;
+    border-radius: 15px;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+/* EFECTO */
+.imagen img:hover {
+    transform: scale(1.1) rotate(2deg);
+    box-shadow: 0 0 25px white;
+}
+
+/* BOTÓN */
+.boton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: black;
+    color: white;
+}
+
+/* VIDEO */
+.video {
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MARQUESINA -->
+<div class="marquesina">
+    <div class="texto">FLAUTAS MEXICANAS</div>
+</div>
+
+<div class="info">
+    <h2 style="color:white;">¿Qué son las flautas?</h2>
+
+    <div class="contenido">
+
+        <!-- TEXTO -->
+        <div class="texto-info">
+            <p>
+                Las flautas son un platillo tradicional mexicano hecho con tortillas enrolladas rellenas, generalmente de pollo, res o papa, y fritas hasta quedar crujientes.
+            </p>
+
+            <p>
+                Se sirven acompañadas de crema, lechuga, queso, salsa y a veces aguacate, siendo un platillo muy popular en todo México.
+            </p>
+
+            <h3>Ingredientes:</h3>
+            <ul>
+                <li>Tortillas de maíz</li>
+                <li>Pollo deshebrado (o papa/res)</li>
+                <li>Aceite para freír</li>
+                <li>Lechuga picada</li>
+                <li>Crema</li>
+                <li>Queso rallado</li>
+                <li>Salsa al gusto</li>
+                <li>Aguacate (opcional)</li>
+            </ul>
+
+            <h3>¿Cómo se preparan?</h3>
+            <p>
+                1. Rellena las tortillas con el pollo deshebrado.<br>
+                2. Enróllalas firmemente formando las flautas.<br>
+                3. Fríelas en aceite caliente hasta que estén doradas y crujientes.<br>
+                4. Retira el exceso de aceite y sírvelas.<br>
+                5. Agrega encima lechuga, crema, queso, salsa y aguacate al gusto.
+            </p>
+
+            <a href="index.html" class="boton">Ir a página principal</a>
+        </div>
+
+        <!-- IMAGEN -->
+        <div class="imagen">
+            <img src="https://th.bing.com/th/id/R.7fbb2811197e8da1b02e4e36d726365a?rik=45AOdYXY9M%2bLcQ&pid=ImgRaw&r=0">
+        </div>
+
+    </div>
+
+    <!-- VIDEO -->
+    <div class="video">
+        <h3 style="color:white;">Cómo hacer flautas</h3>
+        <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/6YxK9zG8K5A" 
+        frameborder="0" allowfullscreen>
+        </iframe>
+    </div>
+
+</div>
+
+</body>
+</html>

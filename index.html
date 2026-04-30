@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Yo Digital</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(to right, #1e1e1e, #3a3a3a);
+    color: white;
+    margin: 0;
+}
+
+/* TÍTULO */
+h1 {
+    font-size: 8vw;
+    margin-top: 20px;
+    text-shadow: 3px 3px 8px black;
+}
+
+/* IMAGEN PRINCIPAL */
+.imagen-principal img {
+    width: 80%;
+    max-width: 300px;
+    border: 8px solid white;
+    border-radius: 15px;
+    box-shadow: 0 0 20px black;
+    margin: 20px;
+}
+
+/* CONTENEDOR RESPONSIVE */
+.tabla-container {
+    overflow-x: auto;
+}
+
+/* TABLA */
+table {
+    margin: auto;
+    border-spacing: 15px;
+    min-width: 600px;
+}
+
+/* CELDAS (más pequeñas) */
+td {
+    width: 130px;
+    height: 130px;
+}
+
+/* IMÁGENES (todas iguales) */
+.img-tabla {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border: 5px solid white;
+    border-radius: 10px;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.img-tabla:hover {
+    transform: scale(1.1) rotate(3deg);
+    box-shadow: 0 0 20px yellow;
+}
+
+/* BOTONES */
+.boton {
+    display: inline-block;
+    padding: 10px;
+    font-size: 14px;
+    background: white;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: black;
+    color: white;
+    transform: scale(1.1);
+}
+
+/* 📱 CELULAR */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 12vw;
+    }
+
+    td {
+        width: 110px;
+        height: 110px;
+    }
+
+    .img-tabla {
+        width: 100px;
+        height: 100px;
+    }
+
+    .boton {
+        font-size: 12px;
+        padding: 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>YO DIGITAL</h1>
+
+<!-- IMAGEN PRINCIPAL -->
+<div class="imagen-principal">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRq9IdIjiy7rpJYqGUZBSdxl9-DaaTjbbFeFA&s">
+</div>
+
+<!-- TABLA -->
+<div class="tabla-container">
+<table>
+    <tr>
+        <td><img class="img-tabla" src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Morocco_vs_Niger%2C_February_09_2011-2.jpg/330px-Morocco_vs_Niger%2C_February_09_2011-2.jpg"></td>
+        <td><img class="img-tabla" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTrhrJgy6Ixe_edtZDtHUDk1bqw5MfsZQ92MkNP2ftgX8VYJlAhow6vgvB9pAQ8FiPj9VsnPfjfuc_WAnVBMLZkY5cvgxYG&s&ec=121638510"></td>
+        <td><img class="img-tabla" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlApt0hz9j3PS1JTSfonoMvVn3T9sGcAUe2A&s"></td>
+        <td><img class="img-tabla" src="https://cdn-ilddihb.nitrocdn.com/MgqZCGPEMHvMRLsisMUCAIMWvgGMxqaj/assets/images/optimized/rev-c3f2150/www.goya.com/wp-content/uploads/2023/10/beef-flautas-900x900.jpg"></td>
+    </tr>
+
+    <tr>
+        <td><a href="equipo.html" class="boton">Página 1</a></td>
+        <td><a href="pelicula.html" class="boton">Página 2</a></td>
+        <td><a href="Kevin Kaarl.html" class="boton">Página 3</a></td>
+        <td><a href="platillo.html" class="boton">Página 4</a></td>
+    </tr>
+</table>
+</div>
+
+</body>
+</html>

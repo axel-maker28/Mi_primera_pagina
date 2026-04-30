@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Selección de Níger</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+
+    /* FONDO TEMÁTICO */
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1508098682722-e99c643e7f0b");
+
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+
+/* MARQUESINA */
+.marquesina {
+    width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    position: fixed;
+    top: 0;
+}
+
+.texto {
+    display: inline-block;
+    padding-left: 100%;
+    animation: mover 10s linear infinite;
+    font-size: 50px;
+    font-weight: bold;
+    color: #FFD700;
+    text-shadow: 2px 2px 5px black;
+}
+
+@keyframes mover {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-100%); }
+}
+
+/* CONTENEDOR GENERAL */
+.info {
+    width: 80%;
+    margin: 120px auto 40px;
+}
+
+/* FLEX */
+.contenido {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* TEXTO */
+.texto-info {
+    flex: 1;
+    background: rgba(0,0,0,0.65);
+    padding: 25px;
+    border-radius: 15px;
+    color: white;
+    text-align: justify;
+    line-height: 1.7;
+    box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+/* IMAGEN */
+.imagen {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.imagen img {
+    width: 350px;
+    border-radius: 15px;
+    border: 4px solid white;
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+/* EFECTO */
+.imagen img:hover {
+    transform: scale(1.1) rotate(2deg);
+    box-shadow: 0 0 25px #FFD700;
+}
+
+/* BOTÓN */
+.boton {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #FFD700;
+    color: black;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.boton:hover {
+    background: black;
+    color: #FFD700;
+}
+
+/* VIDEO */
+.video {
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MARQUESINA -->
+<div class="marquesina">
+    <div class="texto">SELECCIÓN DE NÍGER ⚽</div>
+</div>
+
+<div class="info">
+    <h2 style="color:white;">¿Qué es la Selección de Níger?</h2>
+
+    <div class="contenido">
+
+        <!-- TEXTO -->
+        <div class="texto-info">
+            <p>
+                La selección de fútbol de Níger representa a este país africano en competiciones internacionales. Es administrada por la Federación Nigerina de Fútbol.
+            </p>
+
+            <p>
+                Aunque no es una de las selecciones más fuertes de África, ha participado en torneos importantes como la Copa Africana de Naciones.
+            </p>
+
+            <a href="index.html" class="boton">Ir a página principal</a>
+        </div>
+
+        <!-- IMAGEN -->
+        <div class="imagen">
+            <img src="https://pictures.tribuna.com/image/09a50896-5ee7-4326-8ae1-764372cc05f1">
+        </div>
+
+    </div>
+
+    <!-- VIDEO -->
+    <div class="video">
+        <h3 style="color:white;">Partido de la Selección de Níger</h3>
+        <iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/3v6xJZx0XwE" 
+        frameborder="0" 
+        allowfullscreen>
+        </iframe>
+    </div>
+
+</div>
+
+</body>
+</html>
